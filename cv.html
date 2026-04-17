@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: rgba(15,23,42,0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+.profile h1 {
+    color: #facc15;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* TITLE */
+.card h2 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+/* LIST */
+ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.5);
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="cv.html">CV</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- PROFILE -->
+<div class="profile">
+    <img src="foto1.jpeg" alt="Foto Profil">
+    <h1>SIDIQ KURNIA SAPUTRA</h1>
+    <p>Email: monkeydluffy@gmail.com</p>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+
+    <!-- SKILL -->
+    <div class="card">
+        <h2>💻 Skill</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Python</li>
+            <li>Editing Video</li>
+            <li>Trading Dasar</li>
+        </ul>
+    </div>
+
+    <!-- PENDIDIKAN -->
+    <div class="card">
+        <h2>🎓 Pendidikan</h2>
+        <ul>
+            <li>SMK Jurusan TKJ</li>
+        </ul>
+    </div>
+
+    <!-- PENGALAMAN -->
+    <div class="card">
+        <h2>🚀 Pengalaman</h2>
+        <ul>
+            <li>Membuat website sederhana</li>
+            <li>Belajar coding Python</li>
+        </ul>
+    </div>
+
+    <!-- TUJUAN -->
+    <div class="card">
+        <h2>🎯 Tujuan</h2>
+        <p>
+            Menjadi ahli di bidang teknologi dan mencapai kebebasan finansial.
+        </p>
+    </div>
+
+</div>
+
+</div>
+
+<footer>
+<p>📄 CV Modern - 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Bajak Laut</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: rgba(15,23,42,0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* TITLE */
+.hero h1 {
+    font-size: 45px;
+    color: #facc15;
+    margin-bottom: 15px;
+}
+
+/* SUBTITLE */
+.hero p {
+    font-size: 18px;
+    color: #94a3b8;
+    max-width: 600px;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #facc15;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* CARD */
+.card {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="cv.html">CV</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>🏴‍☠️ Selamat Datang</h1>
+    <p>
+        Saya adalah seorang petualang di dunia coding, bisnis, dan pengembangan diri.
+        Seperti bajak laut, saya sedang mencari "harta karun" kesuksesan.
+    </p>
+
+    <button class="btn" onclick="scrollToAbout()">Jelajahi Lebih</button>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+    <h2 style="color:#38bdf8;">Tentang Saya</h2>
+
+    <div class="card">
+        <p>
+            Saya suka belajar teknologi, coding, dan trading.  
+            Saya percaya bahwa konsistensi dan usaha adalah kunci untuk mencapai tujuan besar.
+        </p>
+    </div>
+</div>
+
+<footer>
+    <p>🏴‍☠️ 2026 - Website Bajak Laut Modern</p>
+</footer>
+
+<script>
+function scrollToAbout() {
+    document.getElementById("about").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
